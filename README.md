@@ -5,7 +5,7 @@
 > development team was dissolved. The software is unmaintained and must not be installed or used
 > on production systems, Internet-connected devices, or current Raspberry Pi installations.
 
-`ddcmaker` was the shared Python library for the zsylmaker Raspberry Pi robot series. It included
+`ddcmaker` was the shared Python library for a discontinued Raspberry Pi robot series. It included
 device control, serial communication, computer-vision demonstrations, web services, and system
 startup configuration.
 
@@ -35,7 +35,7 @@ insecure design patterns, unavailable domains, and assumptions specific to the o
 
 ## 中文说明
 
-这是 zsylmaker 树莓派机器人系列使用过的历史代码。对应机器人已经停产，原开发团队也已
+这是某款树莓派机器人系列使用过的历史代码。对应机器人已经停产，原开发团队也已
 解散。本仓库仅用于纪念和保存项目历史，不再维护、更新、发布版本或提供技术支持。
 
 旧版安装程序会修改系统 Nginx、pip 配置并启动后台脚本，部分服务代码也不符合当前安全
